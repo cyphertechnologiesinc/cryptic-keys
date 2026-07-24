@@ -1,0 +1,58 @@
+{
+  "name": "@cryptic/keys",
+  "version": "0.1.0",
+  "description": "Generate post-quantum and NaCl keys, sign messages, and encrypt data — for Node, Electron, and browsers.",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "watch": "tsc -p tsconfig.json --watch",
+    "clean": "rm -rf dist",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "example": "npm run build && tsc -p examples/tsconfig.json && node dist-examples/generate-and-sign.js"
+  },
+  "dependencies": {
+    "@noble/curves": "^1.6.0",
+    "@noble/hashes": "^1.5.0",
+    "@noble/post-quantum": "^0.2.1",
+    "bs58": "^6.0.0",
+    "tweetnacl": "^1.0.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "typescript": "^5.5.4"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "cryptography",
+    "post-quantum",
+    "ml-kem",
+    "ml-dsa",
+    "dilithium",
+    "kyber",
+    "ed25519",
+    "nacl",
+    "signatures",
+    "encryption"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cyphertechnologiesinc/cryptic-keys"
+  }
+}
