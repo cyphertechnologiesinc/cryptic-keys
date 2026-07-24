@@ -182,12 +182,15 @@ For Electron **renderer** processes, import normally. For **main** process, same
 npm run example
 ```
 
-## Publishing
+## Contributing
 
-```bash
-npm run build
-npm publish --access public
-```
+Contributions are welcome — bug reports, docs improvements, and pull requests.
+
+1. Fork the repo and create a branch for your change.
+2. Run `npm install`, `npm run build`, and `npm run example` before opening a PR.
+3. Open a pull request with a clear description of what changed and why.
+
+Please do not publish this package to npm or other registries; releases are handled by the maintainers.
 
 ## License
 
